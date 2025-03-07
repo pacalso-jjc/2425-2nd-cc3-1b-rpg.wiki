@@ -1,4 +1,5 @@
 ```mermaid
+classDiagram
 class Item{
    -String name
    -String rarity
