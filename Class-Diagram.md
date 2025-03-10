@@ -42,4 +42,12 @@ classDiagram
         - Scanner sc
         + String getInput()
     }
+
+   class Item{
+        - String name
+        - String description
+        - String rarity
+        - int quantity
+        - int value
+   }
 ```
