@@ -26,6 +26,14 @@ classDiagram
         +run()
     }
 
+    class Item{
+        -String name
+        -String description
+        -int rarity
+        -int value
+        -int quantity
+    }
+
     class Game{
         - Menu menu
         - boolean isRunning
@@ -42,12 +50,5 @@ classDiagram
         - Scanner sc
         + String getInput()
     }
-
-   class Item{
-        -String name
-        -String description
-        -String rarity
-        -int value
-        -int quantity
-    }
 ```
+
