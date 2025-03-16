@@ -1,4 +1,4 @@
-```mermaid
+## ### # ## # ### ```mermaid
 ---
 title: Fantasy RPG
 ---
@@ -122,5 +122,10 @@ classDiagram
         +viewItemsByType(type: String) List
     }
 
+    Entity <|-- Monster
+    class Monster {
+        -String type
+        +Monster(name: String, hp: int, level: int, type: String)
+    }
 
 ```
